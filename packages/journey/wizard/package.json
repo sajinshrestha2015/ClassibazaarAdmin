@@ -1,0 +1,17 @@
+{
+  "name": "@classibazaarnepal-one/wizard",
+  "version": "0.0.1",
+  "main": "src",
+  "license": "MIT",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test": "echo \"Error: no test360 specified\" && exit 0"
+  },
+  "dependencies": {
+    "@classibazaarnepal-one/appheader": "0.0.1",
+    "@classibazaarnepal-one/responsive-screen": "0.0.1"
+  },
+  "peerDependencies": {
+    "react-native-toast-message": "*"
+  }
+}

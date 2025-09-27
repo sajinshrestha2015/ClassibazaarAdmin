@@ -1,0 +1,40 @@
+{
+  "name": "@classibazaarnepal-one/auth",
+  "version": "0.0.1",
+  "main": "src",
+  "license": "MIT",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test": "echo \"Error: no test360 specified\" && exit 0"
+  },
+  "dependencies": {
+    "@classibazaarnepal-one/appbutton": "0.0.1",
+    "@classibazaarnepal-one/appheader": "0.0.1",
+    "@classibazaarnepal-one/appheadertop": "0.0.1",
+    "@classibazaarnepal-one/appheadingtext": "0.0.1",
+    "@classibazaarnepal-one/appinputcomponent": "0.0.1",
+    "@classibazaarnepal-one/appinputpassword": "0.0.1",
+    "@classibazaarnepal-one/appinputverify": "0.0.1",
+    "@classibazaarnepal-one/appmobilenumcomponent": "0.0.1",
+    "@classibazaarnepal-one/appotpcodeinput": "0.0.1",
+    "@classibazaarnepal-one/appsuccessmodal": "0.0.1",
+    "@classibazaarnepal-one/appviewwithicon": "0.0.1",
+    "@classibazaarnepal-one/assets": "0.0.1",
+    "@classibazaarnepal-one/choosephotooption": "0.0.1",
+    "@classibazaarnepal-one/google-login": "0.0.1",
+    "@classibazaarnepal-one/push-notification": "0.0.1",
+    "@classibazaarnepal-one/react-context-actions": "0.0.1",
+    "@classibazaarnepal-one/responsive-screen": "0.0.1",
+    "@classibazaarnepal-one/verifyphonepopup": "0.0.1",
+    "@react-native-async-storage/async-storage": "^1.17.11",
+    "react-native-image-picker": "^5.3.1",
+    "react-native-keyboard-aware-scroll-view": "^0.9.5"
+  },
+  "devDependencies": {
+    "react-native-device-info": "^10.6.0",
+    "react-native-permissions": "^3.8.0"
+  },
+  "peerDependencies": {
+    "react-native-toast-message": "*"
+  }
+}

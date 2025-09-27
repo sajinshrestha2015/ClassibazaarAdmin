@@ -1,0 +1,31 @@
+{
+  "name": "@classibazaarnepal-one/profile",
+  "version": "0.0.1",
+  "main": "src",
+  "license": "MIT",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test": "echo \"Error: no test360 specified\" && exit 0"
+  },
+  "dependencies": {
+    "@classibazaarnepal-one/appbutton": "0.0.1",
+    "@classibazaarnepal-one/appcustommodal": "0.0.1",
+    "@classibazaarnepal-one/appdealfoundheader": "0.0.1",
+    "@classibazaarnepal-one/appheader": "0.0.1",
+    "@classibazaarnepal-one/appheadertop": "0.0.1",
+    "@classibazaarnepal-one/appheadertop1": "0.0.1",
+    "@classibazaarnepal-one/appimagewithloading": "0.0.1",
+    "@classibazaarnepal-one/appinputwithicon": "0.0.1",
+    "@classibazaarnepal-one/appmultipleselect": "0.0.1",
+    "@classibazaarnepal-one/appsearch": "0.0.1",
+    "@classibazaarnepal-one/appviewwithiconl": "0.0.1",
+    "@classibazaarnepal-one/cardetailscard": "0.0.1",
+    "@classibazaarnepal-one/carprice": "0.0.1",
+    "@classibazaarnepal-one/inbox": "0.0.1",
+    "@classibazaarnepal-one/myads": "0.0.1",
+    "@classibazaarnepal-one/responsive-screen": "0.0.1"
+  },
+  "peerDependencies": {
+    "react-native-toast-message": "*"
+  }
+}

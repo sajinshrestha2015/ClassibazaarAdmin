@@ -1,0 +1,16 @@
+{
+  "name": "@classibazaarnepal-one/responsive-screen",
+  "version": "0.0.1",
+  "main": "src",
+  "license": "MIT",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test": "echo \"Error: no test360 specified\" && exit 0"
+  },
+  "peerDependencies": {
+    "react-native": "*"
+  },
+  "dependencies": {
+    "react-native-responsive-screen": "^1.4.2"
+  }
+}

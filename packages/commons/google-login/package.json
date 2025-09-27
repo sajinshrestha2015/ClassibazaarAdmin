@@ -1,0 +1,13 @@
+{
+  "name": "@classibazaarnepal-one/google-login",
+  "version": "0.0.1",
+  "main": "src",
+  "license": "MIT",
+  "devDependencies": {
+    "@react-native-google-signin/google-signin": "^9.0.2"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

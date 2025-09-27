@@ -1,0 +1,13 @@
+{
+  "name": "@classibazaarnepal-one/assets",
+  "version": "0.0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react-native": "*"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@classibazaarnepal-one/apple-login",
+  "version": "0.0.1",
+  "main": "src",
+  "license": "MIT",
+  "devDependencies": {
+    "@invertase/react-native-apple-authentication": "^2.2.2",
+    "jwt-decode": "^4.0.0"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

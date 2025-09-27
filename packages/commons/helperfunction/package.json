@@ -1,0 +1,16 @@
+{
+  "name": "@classibazaarnepal-one/helperfunctons",
+  "version": "0.0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "dependencies": {
+    "@classibazaarnepal-one/rootnavigation": "0.0.1",
+    "@react-native-async-storage/async-storage": "^1.18.1",
+    "moment": "^2.29.4",
+    "react-native-toast-message": "^2.1.5"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@classibazaarnepal-one/imagewithwishlist",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "mslesu",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 todo specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "dependencies": {
+    "@classibazaarnepal-one/appimagewithloading": "0.0.1",
+    "@classibazaarnepal-one/assets": "0.0.1",
+    "@classibazaarnepal-one/circlewithicon": "0.0.1",
+    "@classibazaarnepal-one/responsive-screen": "0.0.1"
+  },
+  "peerDependencies": {
+    "prop-types": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

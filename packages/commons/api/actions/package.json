@@ -1,0 +1,14 @@
+{
+  "name": "@classibazaarnepal-one/react-context-actions",
+  "version": "0.0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test": "echo \"Error: no test360 specified\" && exit 0"
+  },
+  "peerDependencies": {
+    "@classibazaarnepal-one/react-api": "0.0.1",
+    "react-native-toast-message": "*"
+  }
+}

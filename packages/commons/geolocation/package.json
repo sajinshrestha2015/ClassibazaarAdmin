@@ -1,0 +1,17 @@
+{
+  "name": "@classibazaarnepal-one/geolocation",
+  "version": "0.0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "@react-native-async-storage/async-storage": "*",
+    "react-native-geolocation-service": "*"
+  },
+  "devDependencies": {
+    "@testing-library/react-native": "^11.3.0"
+  }
+}
